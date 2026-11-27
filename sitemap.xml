@@ -1,23 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
           http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- 메인 계산기 페이지 -->
+  <!-- 硫붿씤 怨꾩궛湲??섏씠吏 -->
   <url>
-    <loc>https://your-domain.com/</loc>
+    <loc>https://chowane.github.io/lowkey-minsalary/</loc>
     <lastmod>2025-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- 개인정보처리방침 -->
+  <!-- 媛쒖씤?뺣낫泥섎━諛⑹묠 -->
   <url>
-    <loc>https://your-domain.com/privacy.html</loc>
+    <loc>https://chowane.github.io/lowkey-minsalary/privacy.html</loc>
     <lastmod>2025-01-01</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
 </urlset>
+
