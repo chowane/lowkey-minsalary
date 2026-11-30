@@ -2,5 +2,4 @@ User-agent: *
 Allow: /
 Disallow:
 
-# 사이트맵 위치 (도메인을 실제 도메인으로 변경하세요)
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://chowane.github.io/lowkey-minsalary/sitemap.xml

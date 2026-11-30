@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>최저임금 실수령액 계산기 2025 - 월급 세금 계산</title>
-  <meta name="description" content="2025년 최저임금 10,030원 기준 실수령액 자동 계산. 주휴수당 포함 월급, 4대보험(국민연금·건강보험·고용보험) 공제액, 소득세 간이 계산. 연봉→월급→시급 역산 기능 제공.">
-  <meta name="keywords" content="최저임금,실수령액,2025,최저시급,월급계산기,4대보험,소득세,주휴수당,세금계산,급여계산기">
+  <title>최저임금 실수령액 계산기 2027 - 월급 세금 계산</title>
+  <meta name="description" content="2027년 최저임금 10,700원 기준 실수령액 자동 계산. 주휴수당 포함 월급, 4대보험(국민연금·건강보험·고용보험) 공제액, 소득세 간이 계산. 연봉→월급→시급 역산 기능 제공.">
+  <meta name="keywords" content="최저임금,실수령액,2027,최저시급,월급계산기,4대보험,소득세,주휴수당,세금계산,급여계산기">
   <meta name="robots" content="index, follow">
   <meta name="author" content="최저임금 실수령액 계산기">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9883814622945775"
      crossorigin="anonymous"></script>
-  <meta property="og:title" content="최저임금 실수령액 계산기 2025 - 월급 세금 계산">
-  <meta property="og:description" content="2025년 최저임금 10,030원 기준 실수령액 자동 계산기. 4대보험 및 소득세 공제 내역 포함. 연봉 역산 기능 제공.">
+  <meta property="og:title" content="최저임금 실수령액 계산기 2027 - 월급 세금 계산">
+  <meta property="og:description" content="2027년 최저임금 10,700원 기준 실수령액 자동 계산기. 4대보험 및 소득세 공제 내역 포함. 연봉 역산 기능 제공.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:site_name" content="최저임금 실수령액 계산기">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="최저임금 실수령액 계산기 2025">
-  <meta name="twitter:description" content="2025년 최저임금 10,030원 기준 실수령액 자동 계산. 4대보험 및 소득세 포함.">
+  <meta name="twitter:title" content="최저임금 실수령액 계산기 2027">
+  <meta name="twitter:description" content="2027년 최저임금 10,700원 기준 실수령액 자동 계산. 4대보험 및 소득세 포함.">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; }
@@ -39,7 +39,7 @@
     <header class="text-center mb-6">
       <h1 class="text-2xl font-extrabold text-blue-700 leading-tight">최저임금 실수령액 계산기</h1>
       <p class="text-sm text-gray-500 mt-1">
-        2025년 최저시급 <strong class="text-blue-600 font-bold">10,030원</strong> 기준
+        2027년 최저시급 <strong class="text-blue-600 font-bold">10,700원</strong> 기준
       </p>
     </header>
 
@@ -52,20 +52,24 @@
 
       <!-- 연도 탭 -->
       <div class="flex gap-2 mb-4">
-        <button id="tab-2024" onclick="setYear(2024)"
-          class="year-tab flex-1 py-2 text-sm font-semibold rounded-xl border transition-all duration-200">
-          2024년
-        </button>
         <button id="tab-2025" onclick="setYear(2025)"
           class="year-tab flex-1 py-2 text-sm font-semibold rounded-xl border transition-all duration-200">
           2025년
+        </button>
+        <button id="tab-2026" onclick="setYear(2026)"
+          class="year-tab flex-1 py-2 text-sm font-semibold rounded-xl border transition-all duration-200">
+          2026년
+        </button>
+        <button id="tab-2027" onclick="setYear(2027)"
+          class="year-tab flex-1 py-2 text-sm font-semibold rounded-xl border transition-all duration-200">
+          2027년
         </button>
       </div>
 
       <!-- 현재 최저시급 -->
       <div class="flex items-center justify-between bg-blue-50 rounded-xl px-4 py-3 mb-5">
         <span class="text-sm text-gray-500">현재 최저시급</span>
-        <span id="current-wage" class="text-xl font-extrabold text-blue-700">10,030원</span>
+        <span id="current-wage" class="text-xl font-extrabold text-blue-700">10,700원</span>
       </div>
 
       <!-- 주간 근로시간 입력 -->
@@ -241,10 +245,22 @@
         </thead>
         <tbody class="divide-y divide-gray-50">
           <tr class="font-bold text-blue-700 bg-blue-50">
-            <td class="py-2.5 pl-1 rounded-l-lg">2025년</td>
+            <td class="py-2.5 pl-1 rounded-l-lg">2027년</td>
+            <td class="py-2.5 text-right">10,700원</td>
+            <td class="py-2.5 text-right">2,236,300원</td>
+            <td class="py-2.5 text-right text-green-600 rounded-r-lg">+3.7%</td>
+          </tr>
+          <tr class="text-gray-600">
+            <td class="py-2.5 pl-1">2026년</td>
+            <td class="py-2.5 text-right">10,320원</td>
+            <td class="py-2.5 text-right">2,156,880원</td>
+            <td class="py-2.5 text-right text-green-600">+2.9%</td>
+          </tr>
+          <tr class="text-gray-600">
+            <td class="py-2.5 pl-1">2025년</td>
             <td class="py-2.5 text-right">10,030원</td>
             <td class="py-2.5 text-right">2,096,270원</td>
-            <td class="py-2.5 text-right text-green-600 rounded-r-lg">+1.7%</td>
+            <td class="py-2.5 text-right text-green-600">+1.7%</td>
           </tr>
           <tr class="text-gray-600">
             <td class="py-2.5 pl-1">2024년</td>
@@ -257,18 +273,6 @@
             <td class="py-2.5 text-right">9,620원</td>
             <td class="py-2.5 text-right">2,010,580원</td>
             <td class="py-2.5 text-right text-green-600">+5.0%</td>
-          </tr>
-          <tr class="text-gray-600">
-            <td class="py-2.5 pl-1">2022년</td>
-            <td class="py-2.5 text-right">9,160원</td>
-            <td class="py-2.5 text-right">1,914,440원</td>
-            <td class="py-2.5 text-right text-green-600">+5.1%</td>
-          </tr>
-          <tr class="text-gray-600">
-            <td class="py-2.5 pl-1">2021년</td>
-            <td class="py-2.5 text-right">8,720원</td>
-            <td class="py-2.5 text-right">1,822,480원</td>
-            <td class="py-2.5 text-right text-green-600">+1.5%</td>
           </tr>
         </tbody>
       </table>
@@ -316,7 +320,7 @@
     <!-- 푸터 -->
     <footer class="text-center text-xs text-gray-400 space-y-1 pt-2">
       <p>
-        © 2025 최저임금 실수령액 계산기
+        © 2027 최저임금 실수령액 계산기
         <span class="mx-1">·</span>
         <a href="privacy.html" class="underline hover:text-gray-600 transition-colors">개인정보처리방침</a>
       </p>
@@ -329,8 +333,8 @@
   <!-- AdSense 광고 영역 - 하단 (320×100 또는 320×50) -->
 
   <script>
-    const WAGES = { 2024: 9860, 2025: 10030 };
-    let activeYear = 2025;
+    const WAGES = { 2024: 9860, 2025: 10030, 2026: 10320, 2027: 10700 };
+    let activeYear = 2027;
 
     function setYear(yr) {
       activeYear = yr;
@@ -465,7 +469,7 @@
     }
 
     // 초기 실행
-    setYear(2025);
+    setYear(2027);
   </script>
 
 </body>

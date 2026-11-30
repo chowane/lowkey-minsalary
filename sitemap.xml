@@ -4,21 +4,20 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
           http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- 硫붿씤 怨꾩궛湲??섏씠吏 -->
+  <!-- 메인 계산기 페이지 -->
   <url>
     <loc>https://chowane.github.io/lowkey-minsalary/</loc>
-    <lastmod>2025-01-01</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- 媛쒖씤?뺣낫泥섎━諛⑹묠 -->
+  <!-- 개인정보처리방침 -->
   <url>
     <loc>https://chowane.github.io/lowkey-minsalary/privacy.html</loc>
-    <lastmod>2025-01-01</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
 </urlset>
-
